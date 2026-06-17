@@ -1,0 +1,62 @@
+/* ===== 💒 婚庆策划管理系统 — 主题变量 ===== */
+:root {
+  --wedding-primary: #D4A574;
+  --wedding-primary-light: #F5E6D3;
+  --wedding-primary-dark: #B8864E;
+  --wedding-brown: #8B4513;
+  --wedding-bg: #F8F5F0;
+  --wedding-white: #FFFFFF;
+  --wedding-text: #333333;
+  --wedding-text-secondary: #666666;
+  --wedding-border: #E8E0D6;
+  --wedding-radius: 8px;
+  --wedding-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+body {
+  font-family: 'Inter', 'Microsoft YaHei', -apple-system, sans-serif;
+  background-color: var(--wedding-bg);
+  color: var(--wedding-text);
+  margin: 0;
+  padding: 0;
+}
+
+/* Element Plus 主题覆写 */
+.el-menu {
+  border-right: none !important;
+}
+
+.el-card {
+  border-radius: var(--wedding-radius);
+  box-shadow: var(--wedding-shadow);
+}
+
+.el-button--primary {
+  --el-button-bg-color: var(--wedding-primary);
+  --el-button-border-color: var(--wedding-primary);
+  --el-button-hover-bg-color: var(--wedding-primary-dark);
+  --el-button-hover-border-color: var(--wedding-primary-dark);
+}
+
+.el-table th.el-table__cell {
+  background-color: var(--wedding-primary-light) !important;
+  color: var(--wedding-text);
+  font-weight: 600;
+}
+
+/* 状态标签 */
+.status-potential { color: #909399; }
+.status-contacted { color: #E6A23C; }
+.status-visited { color: #409EFF; }
+.status-signed { color: #67C23A; }
+.status-in_progress { color: #409EFF; }
+.status-completed { color: #67C23A; }
+.status-lost { color: #F56C6C; }
+.status-pending { color: #909399; }
+.status-overdue { color: #F56C6C; font-weight: bold; }
+
+/* 角色标签 */
+.role-admin { background: #F56C6C; color: white; }
+.role-sales { background: #409EFF; color: white; }
+.role-planner { background: #67C23A; color: white; }
+.role-finance { background: #E6A23C; color: white; }
